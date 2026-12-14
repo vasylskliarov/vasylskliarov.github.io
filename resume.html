@@ -44,6 +44,18 @@
     ]
   }
 }</script>
+<style>
+@media screen{.oss{display:flex;flex-direction:column}.oss .links{order:1}}
+@media print{
+.oss h3,.oss .links{display:inline}
+.oss .links{margin-left:12pt}
+body{line-height:1.22}
+h2{margin:7pt 0 3pt}
+article+article,.earlier{margin-top:5pt}
+.chronology li,.skills p+p{margin-top:1pt}
+article .links{padding-top:0}
+}
+</style>
 </head><body>
 <nav aria-label="Résumé navigation">
  <a href="index.html" class="brand"><svg viewBox="0 0 60 32" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -92,12 +104,24 @@
 </section>
 <section>
  <h2>Selected projects</h2>
+ <div>
  <article>
   <h3>OffsetLens <span class="division">/</span> Rust, Apache Kafka</h3>
   <p>Built a read-only CLI and terminal UI for investigating Kafka consumer lag. OffsetLens shows the offset gap for each partition and how quickly it is changing.</p>
   <p>The synthetic replay shows how a large gap can shrink. At 90 seconds, lag on orders/7 is 16,900 offsets and falling by 250 offsets per second.</p>
   <p class="links"><a href="https://github.com/vasylskliarov/offsetlens">github.com/vasylskliarov/offsetlens</a><a href="https://vasylskliarov.github.io/offsetlens/#demo">Interactive replay</a><a href="https://github.com/vasylskliarov/offsetlens/releases/tag/v0.1.1">Release v0.1.1</a></p>
  </article>
+ <article class="oss">
+  <h3>TopicTrail <span class="division">/</span> Go, Apache Kafka</h3>
+  <p class="links"><a href="https://vasylskliarov.github.io/topictrail/" aria-label="TopicTrail Project site">Project site</a><a href="https://github.com/vasylskliarov/topictrail" aria-label="TopicTrail GitHub">GitHub</a></p>
+  <p>Mapped topics to groups and showed partition lag without reading payloads. Distinguished commits, assignments and unknown membership. Tested 5,000 topics and 20,000 groups in a synthetic catalog.</p>
+ </article>
+ <article class="oss">
+  <h3>ClusterGauge <span class="division">/</span> Go, GridGain, Apache Ignite</h3>
+  <p class="links"><a href="https://vasylskliarov.github.io/clustergauge/" aria-label="ClusterGauge Project site">Project site</a><a href="https://github.com/vasylskliarov/clustergauge" aria-label="ClusterGauge GitHub">GitHub</a><a href="https://github.com/vasylskliarov/clustergauge/releases/tag/v0.1.0" aria-label="ClusterGauge v0.1.0">v0.1.0</a></p>
+  <p>Built read-only checks for cluster state, caches and snapshot diffs. Local tests covered GridGain CE 8.9.39 Thin Client (TLS and authentication on, REST off) and Apache Ignite 2.17.0 (REST).</p>
+ </article>
+ </div>
 </section>
 <section>
  <h2>Skills</h2>
