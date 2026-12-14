@@ -1,0 +1,18 @@
+:root{color-scheme:light;--footer:#efeee9;--button-rule:#abb1b3;--button-hover:#eeefeb;--strong-bg:#121c27;--strong-text:#fff;--strong-hover:#293845;--detail:#78838b;--viz-top:#415061;--viz-end:#23313f;--viz-side:#101b26;--viz-console:#121c27}
+:root[data-color-theme="dark"]{color-scheme:dark;--paper:#11161f;--ink:#eff2f6;--sub:#b0bbca;--line:#3d4755;--rust:#ff926e;--signal:#ff7448;--footer:#171e29;--button-rule:#738196;--button-hover:#202a38;--strong-bg:#e8edf5;--strong-text:#121c27;--strong-hover:#ffffff;--detail:#8392a5;--viz-top:#65778e;--viz-end:#3b4f66;--viz-side:#25364b;--viz-console:#192431}
+@media(prefers-color-scheme:dark){:root:not([data-color-theme]){color-scheme:dark;--paper:#11161f;--ink:#eff2f6;--sub:#b0bbca;--line:#3d4755;--rust:#ff926e;--signal:#ff7448;--footer:#171e29;--button-rule:#738196;--button-hover:#202a38;--strong-bg:#e8edf5;--strong-text:#121c27;--strong-hover:#ffffff;--detail:#8392a5;--viz-top:#65778e;--viz-end:#3b4f66;--viz-side:#25364b;--viz-console:#192431}}
+.theme-picker[hidden]{display:none!important}
+.theme-picker{flex:none;width:66px;min-height:44px;cursor:pointer;border:1px solid var(--button-rule);border-radius:6px;background:var(--paper);color:var(--ink);font:500 13px/1 var(--sans,Arial);padding-inline:6px 3px}
+.theme-picker:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+#top+main~footer,body:has(#top) footer{background:var(--footer)}
+.end,.chronology li+li{border-color:var(--line)}
+.link,a{text-decoration-color:var(--detail)}
+.btn{border-color:var(--button-rule)}
+.btn:hover{background:var(--button-hover)}
+.btn.primary,.download,.skip{background:var(--strong-bg);color:var(--strong-text);border-color:var(--strong-bg)}
+.btn.primary:hover,.download:hover{background:var(--strong-hover);color:var(--strong-text)}
+.console{background:var(--viz-console)}
+.track input::-webkit-slider-thumb{border-color:var(--viz-console)}
+.track input::-moz-range-thumb{border-color:var(--viz-console)}
+.cold{--top:var(--viz-top);--end:var(--viz-end);--side:var(--viz-side)}
+@media(max-width:540px){#top nav{gap:clamp(8px,2vw,13px)}.theme-picker{width:57px;font-size:12px;padding-inline:3px}.brand svg{width:31px}}
