@@ -36,7 +36,7 @@ h1{font-size:clamp(60px,6.8vw,99px);font-weight:600;letter-spacing:-.052em;line-
 .empty{--top:var(--paper);--end:var(--paper);--side:var(--paper);stroke:#acb4b8}
 .callout{color:var(--rust);stroke:none;font:500 15px var(--mono)}
 @media(prefers-reduced-motion:no-preference){
-  .solid{animation:arrive .43s cubic-bezier(.2,.8,.3,1) var(--delay) backwards}
+  .solid{animation:arrive .82s cubic-bezier(.22,.7,.3,1) calc(var(--delay) * 1.35) backwards}
   @keyframes arrive{from{opacity:0;transform:translate(8px,-10px)}}
   .btn,nav a,.link{transition:background-color .15s,color .15s,border-color .15s}
 }
