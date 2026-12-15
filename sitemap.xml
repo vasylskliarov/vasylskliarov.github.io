@@ -2,4 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
  <url><loc>https://skliarov.dev/</loc></url>
  <url><loc>https://skliarov.dev/resume.html</loc></url>
+ <url><loc>https://skliarov.dev/offsetlens/</loc></url>
+ <url><loc>https://skliarov.dev/offsetlens/kafka-consumer-lag-by-partition/</loc></url>
+ <url><loc>https://skliarov.dev/offsetlens/kafka-consumer-groups-describe/</loc></url>
+ <url><loc>https://skliarov.dev/topictrail/</loc></url>
+ <url><loc>https://skliarov.dev/clustergauge/</loc></url>
 </urlset>
