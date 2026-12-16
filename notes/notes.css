@@ -1,0 +1,30 @@
+/* Reuse the portfolio's type, focus and theme tokens. */
+.notes-wrap{width:min(88%,46rem);margin-inline:auto;padding-block:clamp(2.5rem,7vw,5.25rem) clamp(3.5rem,9vw,6.5rem)}
+.notes h1{font-size:clamp(2.1rem,5.6vw,3.8rem);line-height:1.08;letter-spacing:-.045em;margin:1rem 0}
+.notes h2{font-size:clamp(1.3rem,3.3vw,1.8rem);line-height:1.18;letter-spacing:-.025em}
+.notes nav[aria-label="Main"] a[aria-current="page"]{color:var(--rust);text-decoration:underline;text-underline-offset:.25em}
+.notes-lead{font-size:clamp(1.05rem,2.5vw,1.2rem);color:var(--sub);max-width:34rem}
+.note-list{list-style:none;margin:2.1rem 0 0;padding:0}
+.note-list li{padding:1.5rem 0;border-block:1px solid var(--line)}
+.note-list h2{margin:.35rem 0 .5rem}
+.note-list a:hover,.note-copy a,.note-back a,.note-meta a,.notes-footer a:hover{text-decoration:underline;text-underline-offset:.2em}
+.note-copy a,.note-back a{color:var(--rust);overflow-wrap:anywhere}
+.note-meta,.note-back{font-size:.92rem;color:var(--sub)}
+.note-back{margin:0 0 1.3rem}
+.note-copy{font-size:clamp(1rem,2.2vw,1.12rem);line-height:1.65;margin-top:2rem}
+.note-copy p{margin:.9rem 0}
+.note-copy h2{margin:2.25rem 0 .75rem}
+.note-copy ul{padding-inline-start:1.25em}
+.note-copy li+li{margin-top:.5em}
+.note-copy code{font-family:var(--mono);font-size:.88em}
+.note-copy pre,.note-scroll{max-width:100%;overflow-x:auto;margin:1.35rem 0}
+.note-copy pre{background:var(--footer);border:1px solid var(--line);border-radius:8px;padding:1rem;font:normal .9rem/1.55 var(--mono)}
+.note-copy pre code{font-size:inherit}
+.note-copy pre:focus-visible,.note-scroll:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.note-scroll table{min-width:34rem}
+.note-scroll :is(th,td){padding:.6rem .45rem}
+.note-scroll :is(th,td):nth-child(-n+3){text-align:left}
+.note-scroll tbody th{font-weight:500}
+.note-demo{display:inline-block;font-weight:600}
+.notes-footer{border-top:1px solid var(--line);padding:1.1rem 0;background:var(--footer);color:var(--sub)}
+.notes-footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}

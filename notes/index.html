@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering Notes | Vasyl Skliarov</title>
+<meta name="description" content="Practical write-ups on Kafka and distributed systems, with reproducible examples from open-source tools.">
+<link rel="canonical" href="https://skliarov.dev/notes/">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script>try{var theme=localStorage.getItem('vasyl-portfolio-theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.colorTheme=theme}catch{}</script>
+<link rel="stylesheet" href="/styles.css?v=2">
+<link rel="stylesheet" href="/theme.css?v=3" media="screen">
+<link rel="stylesheet" href="/notes/notes.css">
+<script defer src="/theme.js?v=2"></script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://skliarov.dev/notes/">
+<meta property="og:title" content="Engineering Notes | Vasyl Skliarov">
+<meta property="og:description" content="Practical write-ups on Kafka and distributed systems, with reproducible examples from open-source tools.">
+<meta name="twitter:card" content="summary">
+</head>
+<body class="notes">
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+ <div class="wrap">
+  <a href="/" class="logo" aria-label="Vasyl Skliarov, home"><svg viewBox="0 0 60 32" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 1h8l7 21L22 1h8L19 31h-8zM50 1l-2.5 6.3H37.2c-4.1 0-4.9 4.2-1.4 5l6.2 1.3C54.4 16.3 48.8 31 38.4 31H21.9l2.4-6.5h13.9c3.9 0 5-4.1 1.1-4.9l-5.6-1.2C21 15.6 26.5 1 37.3 1Z"/>
+<path fill="#f54b1a" d="M53 24h7l-2.5 7h-7Z"/></svg></a>
+  <nav aria-label="Main">
+   <a href="/#work">Work</a>
+   <a href="/notes/" aria-label="Engineering Notes" aria-current="page">Notes</a>
+   <a href="/resume.html">Résumé</a>
+   <div class="theme-control" data-mode="system" hidden>
+  <button class="theme-trigger" type="button" aria-label="Color theme: System" title="Color theme" aria-controls="theme-options" aria-expanded="false"><svg class="theme-icon theme-icon-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg><svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.7A8.9 8.9 0 0 1 10.3 3.1a9 9 0 1 0 10.6 10.6Z"/></svg><span class="theme-label" aria-hidden="true">Theme</span></button>
+  <div class="theme-options" id="theme-options" role="group" aria-label="Color theme options" hidden>
+   <button type="button" data-theme-option="system" aria-pressed="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg><span>System</span><span class="theme-check" aria-hidden="true">✓</span></button>
+   <button type="button" data-theme-option="light" aria-pressed="false"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Light</span><span class="theme-check" aria-hidden="true">✓</span></button>
+   <button type="button" data-theme-option="dark" aria-pressed="false"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.7A8.9 8.9 0 0 1 10.3 3.1a9 9 0 1 0 10.6 10.6Z"/></svg><span>Dark</span><span class="theme-check" aria-hidden="true">✓</span></button>
+  </div>
+ </div>
+  </nav>
+ </div>
+</header>
+<main id="main" class="notes-wrap" tabindex="-1">
+ <p class="eyebrow">Vasyl Skliarov</p>
+ <h1>Engineering Notes</h1>
+ <p class="notes-lead">Practical write-ups on Kafka and distributed systems, with reproducible examples from open-source tools.</p>
+ <ul class="note-list">
+  <li>
+   <p class="note-meta">Kafka · <time datetime="2026-12-16">December 16, 2026</time></p>
+   <h2><a href="/notes/kafka-consumer-lag-no-active-members/">Kafka Consumer Lag With No Active Members: What Does It Mean?</a></h2>
+   <p>A Kafka group can show 24,100 offsets of lag without an active consumer. Here’s how to check assignments and tell an idle topic from a checkpoint that isn’t moving.</p>
+  </li>
+ </ul>
+</main>
+<footer class="notes-footer">
+ <div class="wrap"><a href="/">Vasyl Skliarov</a><a href="https://github.com/vasylskliarov">GitHub</a><a href="/resume.html">Résumé</a></div>
+</footer>
+</body>
+</html>
